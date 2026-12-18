@@ -1,0 +1,103 @@
+{
+    "best_model": "Gradient Boosting Regressor",
+    "r2_percentage": 99.5,
+    "results": {
+        "Random Forest Regressor": {
+            "r2": 0.991,
+            "mae": 0.512,
+            "rmse": 0.983
+        },
+        "Gradient Boosting Regressor": {
+            "r2": 0.995,
+            "mae": 0.391,
+            "rmse": 0.73
+        }
+    },
+    "top_features": [
+        {
+            "feature": "max_power_bhp",
+            "importance": 0.5750907503789888
+        },
+        {
+            "feature": "car_age",
+            "importance": 0.2358939083444265
+        },
+        {
+            "feature": "brand_Mercedes-Benz",
+            "importance": 0.054798561713691595
+        },
+        {
+            "feature": "engine_cc",
+            "importance": 0.044390492006779934
+        },
+        {
+            "feature": "brand_Mahindra",
+            "importance": 0.015226724419429625
+        },
+        {
+            "feature": "km_driven",
+            "importance": 0.010301843103245528
+        },
+        {
+            "feature": "model_XUV700",
+            "importance": 0.009799671475329686
+        },
+        {
+            "feature": "brand_BMW",
+            "importance": 0.008203988887927536
+        },
+        {
+            "feature": "model_A-Class",
+            "importance": 0.008143986461611743
+        },
+        {
+            "feature": "mileage_kmpl",
+            "importance": 0.007927088605377833
+        },
+        {
+            "feature": "owner_First Owner",
+            "importance": 0.006161311157219953
+        },
+        {
+            "feature": "model_X1",
+            "importance": 0.005541633022124895
+        }
+    ],
+    "dataset_size": 10000,
+    "num_brands": 12,
+    "num_models": 53,
+    "avg_price": 8.94,
+    "min_price": 0.9,
+    "max_price": 84.99,
+    "brands_list": [
+        "Audi",
+        "BMW",
+        "Honda",
+        "Hyundai",
+        "Kia",
+        "MG",
+        "Mahindra",
+        "Maruti Suzuki",
+        "Mercedes-Benz",
+        "Tata",
+        "Toyota",
+        "Volkswagen"
+    ],
+    "fuel_list": [
+        "CNG",
+        "Diesel",
+        "Electric",
+        "Hybrid",
+        "Petrol"
+    ],
+    "transmission_list": [
+        "Automatic",
+        "Manual"
+    ],
+    "owner_list": [
+        "First Owner",
+        "Fourth & Above",
+        "Second Owner",
+        "Third Owner"
+    ]
+}
